@@ -74,6 +74,7 @@ You can override if the menu can be opened by returning true or false in the EH 
 ## gps_menu_opened
 ### Description
 Same as above but you can't override anything and the created display is passed as argument AFTER the menu is created.
+
 ⚠️ This EH is asynchronous
 ### Arguments
 (DISPLAY) _this select 0 : opened menu.
