@@ -28,4 +28,5 @@ To navigate , menu >> navigation >> shift + click on the map where you want to g
 
 ## Known Issues
 
-- If you have already a **RscTitles** class , just place the 2 #include inside the class in config.hpp and move it to your other **RscTitles** class.
+- If you have already a **RscTitles** class , just place the 2 #include inside the class in config.hpp and move it to your other **RscTitles** class. 
+⚠️ Don't forget to edit the the path in your current RscTitles.
