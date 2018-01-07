@@ -11,12 +11,14 @@ Add this line :
 ```
 
 ## Import the data of your current map
-Put [the folder](https://github.com/AmauryD/A3GPS/tree/master/data) with the name of your map inside your gps data folder.
+Put [the folder](https://github.com/AmauryD/A3GPS/tree/master/data) with the name of your map inside your gps/data folder.
+
+For example , if your map is Altis , copy paste the Altis folder into the data folder.
 
 ## To call the Menu
 
 Use the function **gps_menu_fnc_loadGPSMenu** to call the menu 
-### Exemple if you want to open it with an AddAction
+### Example if you want to open it with an AddAction
 ```sqf
    player addAction ["Open GPS",gps_menu_fnc_loadGPSMenu];
 ```
