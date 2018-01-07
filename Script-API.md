@@ -1,3 +1,5 @@
+**ℹ️ Only available in GPS version 1.1+**
+
 Here you'll find all the functions of the GPS you can use and all the Event Handlers
 
 # Event Handlers
