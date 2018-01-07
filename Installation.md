@@ -24,9 +24,11 @@ Use the function **gps_menu_fnc_loadGPSMenu** to call the menu
 ```
 
 Now it should work , have fun !
-To navigate , menu >> navigation >> shift + click on the map where you want to go
+
+To navigate : menu >> navigation >> shift + click on the map where you want to go.
 
 ## Known Issues
 
 - If you have already a **RscTitles** class , just place the 2 #include inside the class in config.hpp and move it to your other **RscTitles** class. 
-⚠️ Don't forget to edit the the path in your current RscTitles.
+
+⚠️ Don't forget to edit the path in your current **RscTitles**.
