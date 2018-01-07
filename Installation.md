@@ -1,5 +1,3 @@
-# Installation 
-
 ## In your description.ext file 
 Add this line : 
 ```sqf
