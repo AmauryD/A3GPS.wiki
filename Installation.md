@@ -1,3 +1,5 @@
+**ℹ️ Only available for GPS version 1.1+**
+
 ## In your description.ext file 
 Add this line : 
 ```sqf
