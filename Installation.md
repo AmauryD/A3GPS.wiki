@@ -20,9 +20,12 @@ For example , if your map is Altis , copy paste the Altis folder into the data f
 ## To call the Menu
 
 Use the function **gps_menu_fnc_loadGPSMenu** to call the menu 
-### Example if you want to open it with an AddAction
+### Example if you want to open it with an AddAction 
+Here we subscribe to the [gps_functions_compiled event](https://github.com/AmauryD/A3GPS/wiki/Script-API#gps_functions_compiled) to insure that the gps functions are defined.
 ```sqf
-   player addAction ["Open GPS",gps_menu_fnc_loadGPSMenu];
+   [missionNameSpace,"gps_functions_compiled",{
+     player addAction ["Open GPS",gps_menu_fnc_loadGPSMenu];
+   }] call bis_fnc_addScriptedEventHandler;
 ```
 
 Now it should work , have fun !
