@@ -9,6 +9,8 @@ You can subscribe to an event handler using [BIS_fnc_addScriptedEventHandler](ht
 ### Description :
 This event triggers when the functions of the gps has finished to compile. 
 
+⚠️ This EH is asynchronous
+
 You can just use the basic functions here.
 ### Arguments
 None
