@@ -65,6 +65,9 @@ You can override if the menu can be opened by returning true or false in the EH 
              case "menu_options": {
                   "ItemGPS" in assignedItems player
              };
+             case "menu_controls": {
+                  "ItemGPS" in assignedItems player
+             };
              case "quick_nav" : {
                    true
              };
