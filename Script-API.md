@@ -1,5 +1,3 @@
-**ℹ️ Only available in GPS version 1.1+**
-
 Here you'll find all the functions of the GPS you can use and all the Event Handlers
 
 # Event Handlers
@@ -88,5 +86,17 @@ Same as above but you can't override anything and the created display is passed 
 ### Example
 None
 
+## gps_main_start
+### Description
+Triggers when the main gps function (fn_main.sqf) is launched 
+
+You can override if the function can start by returning true or false in the EH code.
+
+⚠️ This EH is asynchronous
+### Arguments
+(OBJECT) _this select 0 : Start road.
+(OBJECT) _this select 1 : Goal road.
+### Example
+None
 
 
