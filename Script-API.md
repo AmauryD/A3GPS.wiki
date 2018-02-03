@@ -92,7 +92,6 @@ Triggers when the main gps function (fn_main.sqf) is launched
 
 You can override if the function can start by returning true or false in the EH code.
 
-⚠️ This EH is asynchronous
 ### Arguments
 (OBJECT) _this select 0 : Start road.
 
