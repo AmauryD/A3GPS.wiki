@@ -95,6 +95,7 @@ You can override if the function can start by returning true or false in the EH 
 ⚠️ This EH is asynchronous
 ### Arguments
 (OBJECT) _this select 0 : Start road.
+
 (OBJECT) _this select 1 : Goal road.
 ### Example
 None
