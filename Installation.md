@@ -13,7 +13,7 @@ Add this line :
 ```
 
 ## Import the data of your current map
-Put [the folder](https://github.com/AmauryD/A3GPS/tree/master/data) with the name of your map inside your gps/data folder.
+Put [the folder](https://github.com/AmauryD/A3GPS/tree/master/data) with the name of your map inside your gps_core/data folder.
 
 For example , if your map is Altis , copy paste the Altis folder into the data folder.
 
