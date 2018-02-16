@@ -1,5 +1,3 @@
-Here you'll find all the functions of the GPS you can use and all the Event Handlers
-
 # Event Handlers
 You can subscribe to an event handler using [BIS_fnc_addScriptedEventHandler](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler) , it'll execute to given code every time an event is raised by the GPS.
 
