@@ -1,4 +1,3 @@
-# Event Handlers
 You can subscribe to an event handler using [BIS_fnc_addScriptedEventHandler](https://community.bistudio.com/wiki/BIS_fnc_addScriptedEventHandler) , it'll execute to given code every time an event is raised by the GPS.
 
 ⚠️ Remember to subscribe to an event handler BEFORE it is triggered.
